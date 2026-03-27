@@ -1,4 +1,4 @@
-# AI Commit CLI
+# git-scribe
 
 A tiny, extremely shareable CLI tool that reads your `git diff` and auto-generates the perfect commit message using the Claude API. Solves a daily pain point for every developer by turning stage changes into conventional commits instantly.
 
@@ -10,9 +10,9 @@ A tiny, extremely shareable CLI tool that reads your `git diff` and auto-generat
 
 ## 🚀 Installation
 
-You can install `ai-commit` globally using `npm`:
+You can install `git-scribe` globally using `npm`:
 ```bash
-npm install -g ai-commit-cli
+npm install -g git-scribe
 ```
 *(Or if you are working from the source, run `npm link` in this directory)*
 
@@ -21,9 +21,9 @@ npm install -g ai-commit-cli
 Before using the tool, you need to configure your Anthropic (Claude) API Key.
 
 ```bash
-ai-commit config set <YOUR_CLAUDE_API_KEY>
+git-scribe config set <YOUR_CLAUDE_API_KEY>
 ```
-*Your key is securely stored in `~/.ai-commit-config.json` locally.*
+*Your key is securely stored in `~/.git-scribe-config.json` locally.*
 
 ## 💻 Usage
 
@@ -31,21 +31,21 @@ ai-commit config set <YOUR_CLAUDE_API_KEY>
 Stage your files and let the CLI generate the message for you:
 ```bash
 git add .
-ai-commit generate
+git-scribe generate
 ```
 
 ### Git Hook Integration
-Tired of typing `ai-commit generate`? Install the git hook! 
+Tired of typing `git-scribe generate`? Install the git hook! 
 
 Navigate to your local git repository and run:
 ```bash
-ai-commit hook install
+git-scribe hook install
 ```
-Now, whenever you run `git commit` without a message, `ai-commit` will automatically intercept the flow, read your staged changes, and write the perfect message for you!
+Now, whenever you run `git commit` without a message, `git-scribe` will automatically intercept the flow, read your staged changes, and write the perfect message for you!
 
 To remove the hook at any time:
 ```bash
-ai-commit hook uninstall
+git-scribe hook uninstall
 ```
 
 ## 🤝 Contributing

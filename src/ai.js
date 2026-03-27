@@ -4,7 +4,7 @@ import { getApiKey } from './config.js';
 export async function generateCommitMessage(diff) {
   const apiKey = await getApiKey();
   if (!apiKey) {
-    throw new Error('API key is not set. Please run: ai-commit config set <your-key>');
+    throw new Error('API key is not set. Please run: git-scribe config set <your-key>');
   }
 
   const anthropic = new Anthropic({
@@ -15,7 +15,7 @@ export async function generateCommitMessage(diff) {
 Return ONLY the commit message without any markdown formatting, prefixes, or explanations. 
 
 Example response:
-feat: add ai-commit CLI tool
+feat: add git-scribe CLI tool
 
 Here is the diff:
 ${diff}`;

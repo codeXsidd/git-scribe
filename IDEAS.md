@@ -1,9 +1,9 @@
 # 💡 Ideas & Feature Requests
 
-This document tracks upcoming ideas and potential features for the `ai-commit-cli` project.
+This document tracks upcoming ideas and potential features for the `git-scribe` project.
 
 ## Planned Features
-- [ ] Add support for customizing system prompts via a configuration file (`~/.ai-commit-config.json`).
+- [ ] Add support for customizing system prompts via a configuration file (`~/.git-scribe-config.json`).
 - [ ] Support generating multiple commit message choices and let the user interactively select one via CLI arrows.
 - [ ] Provide options for testing different LLM models and providers like OpenAI, Gemini, or local models via Ollama.
 - [ ] Automatically enforce precise Conventional Commits syntax with pre-commit validation.

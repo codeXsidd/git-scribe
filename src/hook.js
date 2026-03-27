@@ -18,15 +18,15 @@ export async function hookInstall() {
     }
 
     const script = `#!/bin/sh
-# ai-commit hook
+# git-scribe hook
 # The commit message is stored in $1.
 MESSAGE_FILE=$1
 COMMIT_SOURCE=$2
 
 # Only run if no commit source is provided (e.g. not a merge commit, not an amend, etc.)
 if [ -z "$COMMIT_SOURCE" ]; then
-  # Automatically generate commit message using ai-commit CLI
-  ai-commit generate --hook > "$MESSAGE_FILE"
+  # Automatically generate commit message using git-scribe CLI
+  git-scribe generate --hook > "$MESSAGE_FILE"
 fi
 `;
 

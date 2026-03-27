@@ -1,14 +1,14 @@
-# Contributing to AI Commit CLI
+# Contributing to git-scribe
 
-First off, thank you for considering contributing to AI Commit CLI! It's people like you that make open source such a great community.
+First off, thank you for considering contributing to git-scribe! It's people like you that make open source such a great community.
 
 ## 🚀 How to Contribute
 
 ### 1. Fork & Clone
 Fork the repository on GitHub and clone it locally:
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/ai-commit-cli.git
-cd ai-commit-cli
+git clone https://github.com/<YOUR_USERNAME>/git-scribe.git
+cd git-scribe
 ```
 
 ### 2. Install Dependencies
@@ -21,7 +21,7 @@ To test the CLI locally while making changes, you can link the package:
 ```bash
 npm link
 ```
-Now you can use the `ai-commit` command globally, and it will run your local code.
+Now you can use the `git-scribe` command globally, and it will run your local code.
 
 ### 4. Create a Branch
 Create a new branch for your feature or bug fix:

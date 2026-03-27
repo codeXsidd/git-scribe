@@ -12,7 +12,7 @@ import { hookInstall, hookUninstall } from '../src/hook.js';
 const program = new Command();
 
 program
-  .name('ai-commit')
+  .name('git-scribe')
   .description('AI commit message generator CLI')
   .version('1.0.0');
 
@@ -24,7 +24,7 @@ program
   .action(async (action, value) => {
     if (action === 'set') {
       if (!value) {
-        console.error(pc.red('Error: value is required. Usage: ai-commit config set <API_KEY>'));
+        console.error(pc.red('Error: value is required. Usage: git-scribe config set <API_KEY>'));
         process.exit(1);
       }
       await setApiKey(value);
@@ -50,7 +50,7 @@ program
     const key = await getApiKey();
     if (!key) {
       if (options.hook) process.exit(0);
-      console.error(pc.red('Error: API key is not set. Please run: ai-commit config set <API_KEY>'));
+      console.error(pc.red('Error: API key is not set. Please run: git-scribe config set <API_KEY>'));
       process.exit(1);
     }
 

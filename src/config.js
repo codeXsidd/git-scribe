@@ -2,7 +2,7 @@ import fs from 'fs/promises';
 import path from 'path';
 import os from 'os';
 
-const CONFIG_PATH = path.join(os.homedir(), '.ai-commit-config.json');
+const CONFIG_PATH = path.join(os.homedir(), '.git-scribe-config.json');
 
 export async function getConfig() {
   try {
